@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دكان أجمل</title>
+<style>
+body{
+margin:0;
+font-family:Tahoma,Arial,sans-serif;
+background:url('background.jpg') center center no-repeat;
+background-size:cover;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+.box{
+background:rgba(255,255,255,.92);
+padding:30px;
+border-radius:15px;
+width:350px;
+text-align:center;
+}
+input{
+width:100%;
+padding:12px;
+font-size:22px;
+}
+.result{
+font-size:32px;
+font-weight:bold;
+margin-top:15px;
+}
+.btn{
+display:block;
+margin-top:20px;
+background:#25D366;
+color:#fff;
+padding:12px;
+text-decoration:none;
+border-radius:8px;
+}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>دكان أجمل</h1>
+<input type="number" id="amount" placeholder="أدخل المبلغ" oninput="calculate()">
+<div class="result" id="result">0.00 ر.س</div>
+<a class="btn" href="https://wa.me/966508774060" target="_blank">واتساب</a>
+</div>
+<script>
+function calculate(){
+let amount=parseFloat(document.getElementById('amount').value)||0;
+let result=amount*1.5;
+document.getElementById('result').innerHTML=result.toFixed(2)+' ر.س';
+}
+</script>
+</body>
+</html>
